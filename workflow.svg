@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="inputGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="procGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e9d5ff"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="outGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <linearGradient id="execGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.15"/>
+    </filter>
+    <filter id="bigShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#7c3aed" flood-opacity="0.25"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowLight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="url(#bgGrad)"/>
+
+  <!-- 标题 -->
+  <text x="600" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">AI 竞策雷达 · Agent 推理与决策工作流</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" fill="#64748b">从多源信号输入 → 多 Agent 协同推理 → 行动建议输出的完整链路</text>
+
+  <!-- ===== 输入层（左） ===== -->
+  <text x="40" y="105" font-size="13" font-weight="700" fill="#1e40af">▍ 1. 多源信号输入</text>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="120" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="143" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">价格变化</text>
+    <text x="130" y="161" text-anchor="middle" font-size="10" fill="#1e40af">下降 8% / 回升 / 秒杀</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="190" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="213" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">库存变动</text>
+    <text x="130" y="231" text-anchor="middle" font-size="10" fill="#1e40af">断货 / 补货 / 库存紧</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="260" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="283" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">促销动作</text>
+    <text x="130" y="301" text-anchor="middle" font-size="10" fill="#1e40af">Coupon / 站内 Deal / 站外</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="330" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="353" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">Review 增长</text>
+    <text x="130" y="371" text-anchor="middle" font-size="10" fill="#1e40af">增速 / 评分 / 关键词</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="400" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="423" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">Listing 修改</text>
+    <text x="130" y="441" text-anchor="middle" font-size="10" fill="#1e40af">标题 / 主图 / 五点 / A+</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="470" width="180" height="55" rx="10" fill="url(#inputGrad)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="130" y="493" text-anchor="middle" font-size="12" font-weight="600" fill="#1e3a8a">BSR 排名</text>
+    <text x="130" y="511" text-anchor="middle" font-size="10" fill="#1e40af">类目排名 / 关键词排名</text>
+  </g>
+
+  <!-- 左侧收束箭头 -->
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <path d="M 220 147 Q 270 147 295 290"/>
+    <path d="M 220 217 Q 270 217 295 300"/>
+    <path d="M 220 287 Q 270 287 295 310"/>
+    <path d="M 220 357 Q 270 357 295 320"/>
+    <path d="M 220 427 Q 270 427 295 330"/>
+    <path d="M 220 497 Q 270 497 295 340"/>
+  </g>
+
+  <!-- ===== 中部：事件聚合 ===== -->
+  <g filter="url(#shadow)">
+    <rect x="295" y="260" width="190" height="90" rx="10" fill="url(#procGrad)" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="390" y="285" text-anchor="middle" font-size="13" font-weight="700" fill="#3b0764">事件聚合 & 归因</text>
+    <text x="390" y="307" text-anchor="middle" font-size="11" fill="#5b21b6">Diff 计算</text>
+    <text x="390" y="325" text-anchor="middle" font-size="11" fill="#5b21b6">异常检测</text>
+    <text x="390" y="343" text-anchor="middle" font-size="11" fill="#5b21b6">关联多维信号</text>
+  </g>
+
+  <!-- 事件聚合到 Agent -->
+  <line x1="485" y1="305" x2="540" y2="305" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ===== 核心：AI Agent 集群（高亮大框） ===== -->
+  <g filter="url(#bigShadow)">
+    <rect x="540" y="120" width="380" height="400" rx="16" fill="#faf5ff" stroke="#7c3aed" stroke-width="3" stroke-dasharray="8,4"/>
+    <text x="730" y="148" text-anchor="middle" font-size="15" font-weight="700" fill="#3b0764">⚡ AI Agent 协同推理集群</text>
+    <text x="730" y="167" text-anchor="middle" font-size="10" fill="#6b21a8">基于阿里云百炼 Model Router 调度</text>
+  </g>
+
+  <!-- Agent 1：策略识别 -->
+  <g filter="url(#shadow)">
+    <rect x="565" y="190" width="160" height="90" rx="10" fill="url(#aiGrad)" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="645" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">策略识别 Agent</text>
+    <text x="645" y="234" text-anchor="middle" font-size="9" fill="#ede9fe">识别：冲榜 / 清库存</text>
+    <text x="645" y="248" text-anchor="middle" font-size="9" fill="#ede9fe">大促预热 / 测试定价</text>
+    <text x="645" y="265" text-anchor="middle" font-size="9" font-style="italic" fill="#ddd6fe">Qwen-Max</text>
+  </g>
+
+  <!-- Agent 2：趋势预测 -->
+  <g filter="url(#shadow)">
+    <rect x="735" y="190" width="160" height="90" rx="10" fill="url(#aiGrad)" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="815" y="215" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">趋势预测 Agent</text>
+    <text x="815" y="234" text-anchor="middle" font-size="9" fill="#ede9fe">预测下一步动作</text>
+    <text x="815" y="248" text-anchor="middle" font-size="9" fill="#ede9fe">时间序列 + 推理</text>
+    <text x="815" y="265" text-anchor="middle" font-size="9" font-style="italic" fill="#ddd6fe">DeepSeek-R1</text>
+  </g>
+
+  <!-- Agent 3：评论挖掘 -->
+  <g filter="url(#shadow)">
+    <rect x="565" y="300" width="160" height="90" rx="10" fill="url(#aiGrad)" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="645" y="325" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">评论挖掘 Agent</text>
+    <text x="645" y="344" text-anchor="middle" font-size="9" fill="#ede9fe">高频痛点 / 真实卖点</text>
+    <text x="645" y="358" text-anchor="middle" font-size="9" fill="#ede9fe">聚类相似问题</text>
+    <text x="645" y="375" text-anchor="middle" font-size="9" font-style="italic" fill="#ddd6fe">Qwen-Plus + Embedding</text>
+  </g>
+
+  <!-- Agent 4：新品机会 -->
+  <g filter="url(#shadow)">
+    <rect x="735" y="300" width="160" height="90" rx="10" fill="url(#aiGrad)" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="815" y="325" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">机会发现 Agent</text>
+    <text x="815" y="344" text-anchor="middle" font-size="9" fill="#ede9fe">蓝海品类 / 价格空白</text>
+    <text x="815" y="358" text-anchor="middle" font-size="9" fill="#ede9fe">新品开发建议</text>
+    <text x="815" y="375" text-anchor="middle" font-size="9" font-style="italic" fill="#ddd6fe">Qwen-Max</text>
+  </g>
+
+  <!-- Agent 5：执行协调 -->
+  <g filter="url(#shadow)">
+    <rect x="650" y="410" width="160" height="85" rx="10" fill="url(#aiGrad)" stroke="#6d28d9" stroke-width="1.5"/>
+    <text x="730" y="435" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">执行协调 Agent</text>
+    <text x="730" y="454" text-anchor="middle" font-size="9" fill="#ede9fe">综合多方结论</text>
+    <text x="730" y="468" text-anchor="middle" font-size="9" fill="#ede9fe">冲突仲裁 / 置信度评估</text>
+    <text x="730" y="483" text-anchor="middle" font-size="9" font-style="italic" fill="#ddd6fe">Function Calling</text>
+  </g>
+
+  <!-- Agent 间协作连线 -->
+  <g stroke="#8b5cf6" stroke-width="1.5" fill="none" marker-end="url(#arrowLight)" stroke-dasharray="3,2">
+    <line x1="725" y1="235" x2="735" y2="235"/> <!-- 1→2 -->
+    <line x1="645" y1="280" x2="645" y2="300"/> <!-- 1→3 -->
+    <line x1="815" y1="280" x2="815" y2="300"/> <!-- 2→4 -->
+    <line x1="725" y1="345" x2="735" y2="345"/> <!-- 3→2 -->
+    <line x1="815" y1="345" x2="810" y2="410"/> <!-- 4→5 -->
+    <line x1="645" y1="345" x2="650" y2="410"/> <!-- 3→5 -->
+    <line x1="730" y1="280" x2="730" y2="410" stroke-dasharray="0"/>
+  </g>
+
+  <!-- Agent → 决策输出 -->
+  <line x1="920" y1="305" x2="965" y2="305" stroke="#475569" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ===== 输出层（右） ===== -->
+  <text x="965" y="105" font-size="13" font-weight="700" fill="#065f46">▍ 3. 决策建议输出</text>
+
+  <g filter="url(#shadow)">
+    <rect x="965" y="120" width="195" height="80" rx="10" fill="url(#outGrad)" stroke="#10b981" stroke-width="1.5"/>
+    <text x="1062" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">📊 竞品策略报告</text>
+    <text x="1062" y="164" text-anchor="middle" font-size="10" fill="#065f46">意图解读 + 时间线</text>
+    <text x="1062" y="180" text-anchor="middle" font-size="10" fill="#065f46">+ 下一步预测</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="965" y="215" width="195" height="80" rx="10" fill="url(#outGrad)" stroke="#10b981" stroke-width="1.5"/>
+    <text x="1062" y="240" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">🎯 行动建议</text>
+    <text x="1062" y="259" text-anchor="middle" font-size="10" fill="#065f46">是否跟价 / 调预算</text>
+    <text x="1062" y="275" text-anchor="middle" font-size="10" fill="#065f46">补货 / Listing 优化</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="965" y="310" width="195" height="80" rx="10" fill="url(#outGrad)" stroke="#10b981" stroke-width="1.5"/>
+    <text x="1062" y="335" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">💎 新品机会</text>
+    <text x="1062" y="354" text-anchor="middle" font-size="10" fill="#065f46">蓝海品类 + 价格区间</text>
+    <text x="1062" y="370" text-anchor="middle" font-size="10" fill="#065f46">开发优先级</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="965" y="405" width="195" height="80" rx="10" fill="url(#outGrad)" stroke="#10b981" stroke-width="1.5"/>
+    <text x="1062" y="430" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">⚠️ 风险预警</text>
+    <text x="1062" y="449" text-anchor="middle" font-size="10" fill="#065f46">竞品突袭 / 合规风险</text>
+    <text x="1062" y="465" text-anchor="middle" font-size="10" fill="#065f46">库存告急</text>
+  </g>
+
+  <!-- ===== 底部：执行闭环 ===== -->
+  <g filter="url(#shadow)">
+    <rect x="295" y="565" width="865" height="120" rx="14" fill="url(#execGrad)" stroke="#ea580c" stroke-width="2"/>
+    <text x="727" y="592" text-anchor="middle" font-size="14" font-weight="700" fill="#7c2d12">4. 人工确认 → 自动执行（闭环）</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="320" y="610" width="180" height="55" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="410" y="633" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">① 用户确认</text>
+    <text x="410" y="651" text-anchor="middle" font-size="10" fill="#9a3412">查看报告 · 勾选执行项</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="525" y="610" width="180" height="55" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="615" y="633" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">② AI 自动执行</text>
+    <text x="615" y="651" text-anchor="middle" font-size="10" fill="#9a3412">改价 / 调广告 / 改 Listing</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="730" y="610" width="180" height="55" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+    <text x="820" y="633" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">③ 效果追踪</text>
+    <text x="820" y="651" text-anchor="middle" font-size="10" fill="#9a3412">24h 内复盘 · 二次学习</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="935" y="610" width="200" height="55" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="5,3"/>
+    <text x="1035" y="633" text-anchor="middle" font-size="12" font-weight="600" fill="#7c2d12">④ 持续优化</text>
+    <text x="1035" y="651" text-anchor="middle" font-size="10" fill="#9a3412">数据回流 → 模型微调</text>
+  </g>
+
+  <!-- 底部水平箭头 -->
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="500" y1="637" x2="523" y2="637"/>
+    <line x1="705" y1="637" x2="728" y2="637"/>
+    <line x1="910" y1="637" x2="933" y2="637"/>
+  </g>
+
+  <!-- 数据回流虚线（从持续优化到输入层） -->
+  <path d="M 1035 610 Q 1100 540 1100 320 Q 1100 145 130 145" stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="6,4" marker-end="url(#arrowLight)"/>
+  <text x="1110" y="380" font-size="10" fill="#64748b" transform="rotate(90 1110 380)">数据回流 · 持续学习</text>
+
+  <!-- 底部注释 -->
+  <text x="600" y="730" text-anchor="middle" font-size="11" fill="#64748b">核心思路：多 Agent 协同 → 冲突仲裁 → 可执行建议；所有结论附带证据链与置信度</text>
+  <text x="600" y="748" text-anchor="middle" font-size="11" fill="#64748b">设计原则：可解释 · 可干预 · 可回滚（执行前必经用户确认）</text>
+</svg>

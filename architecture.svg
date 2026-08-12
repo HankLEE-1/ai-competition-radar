@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 720" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <!-- 渐变定义 -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2f7"/>
+    </linearGradient>
+    <linearGradient id="dataGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="collectGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="100%" stop-color="#fdba74"/>
+    </linearGradient>
+    <linearGradient id="storageGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fbcfe8"/>
+      <stop offset="100%" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <linearGradient id="eventGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="decisionGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a7f3d0"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+    <linearGradient id="uiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fecaca"/>
+      <stop offset="100%" stop-color="#fca5a5"/>
+    </linearGradient>
+    <linearGradient id="actionGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowLight" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="1080" height="720" fill="url(#bgGrad)"/>
+
+  <!-- 标题 -->
+  <text x="540" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#0f172a">AI 竞策雷达 · 系统架构图</text>
+  <text x="540" y="65" text-anchor="middle" font-size="14" fill="#64748b">从数据采集到 AI 决策的全链路分层架构（基于阿里云百炼 Model Router）</text>
+
+  <!-- 左侧用户角色 -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="310" width="130" height="100" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="105" y="338" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">运营团队</text>
+    <text x="105" y="360" text-anchor="middle" font-size="11" fill="#64748b">查看日报</text>
+    <text x="105" y="378" text-anchor="middle" font-size="11" fill="#64748b">决策建议</text>
+    <text x="105" y="396" text-anchor="middle" font-size="11" fill="#64748b">一键执行</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="40" y="430" width="130" height="100" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+    <text x="105" y="458" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">卖家负责人</text>
+    <text x="105" y="480" text-anchor="middle" font-size="11" fill="#64748b">新品机会</text>
+    <text x="105" y="498" text-anchor="middle" font-size="11" fill="#64748b">战略决策</text>
+    <text x="105" y="516" text-anchor="middle" font-size="11" fill="#64748b">效果复盘</text>
+  </g>
+
+  <!-- 右侧标注：AI核心层 -->
+  <g filter="url(#shadow)">
+    <rect x="900" y="290" width="140" height="200" rx="12" fill="#fff7ed" stroke="#fed7aa" stroke-width="2" stroke-dasharray="5,3"/>
+    <text x="970" y="318" text-anchor="middle" font-size="13" font-weight="700" fill="#9a3412">★ AI 智能核心</text>
+    <text x="970" y="346" text-anchor="middle" font-size="11" fill="#7c2d12">• Qwen-Max 推理</text>
+    <text x="970" y="366" text-anchor="middle" font-size="11" fill="#7c2d12">• Qwen-Plus 评论</text>
+    <text x="970" y="386" text-anchor="middle" font-size="11" fill="#7c2d12">• Embedding 聚类</text>
+    <text x="970" y="406" text-anchor="middle" font-size="11" fill="#7c2d12">• Function Calling</text>
+    <text x="970" y="426" text-anchor="middle" font-size="11" fill="#7c2d12">• DeepSeek-R1 趋势</text>
+    <text x="970" y="450" text-anchor="middle" font-size="11" font-weight="600" fill="#9a3412">阿里云百炼</text>
+    <text x="970" y="468" text-anchor="middle" font-size="11" font-weight="600" fill="#9a3412">Model Router</text>
+  </g>
+
+  <!-- 第1层：数据源 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="100" width="640" height="60" rx="10" fill="url(#dataGrad)" stroke="#f59e0b" stroke-width="1.5"/>
+    <text x="560" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#78350f">① 数据源层</text>
+    <text x="270" y="148" font-size="12" fill="#78350f">Amazon SP-API</text>
+    <text x="395" y="148" font-size="12" fill="#78350f">TikTok Shop Open API</text>
+    <text x="555" y="148" font-size="12" fill="#78350f">Shopify Storefront API</text>
+    <text x="730" y="148" font-size="12" fill="#78350f">Keepa / Helium10 第三方</text>
+  </g>
+
+  <!-- 第2层：采集层 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="180" width="640" height="55" rx="10" fill="url(#collectGrad)" stroke="#fb923c" stroke-width="1.5"/>
+    <text x="560" y="202" text-anchor="middle" font-size="13" font-weight="600" fill="#7c2d12">② 数据采集层</text>
+    <text x="330" y="222" font-size="11" fill="#7c2d12">Crawler (Playwright)</text>
+    <text x="480" y="222" font-size="11" fill="#7c2d12">API Poller (Cron)</text>
+    <text x="630" y="222" font-size="11" fill="#7c2d12">增量更新</text>
+    <text x="740" y="222" font-size="11" fill="#7c2d12">反爬策略</text>
+  </g>
+
+  <!-- 第3层：存储层 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="255" width="640" height="55" rx="10" fill="url(#storageGrad)" stroke="#ec4899" stroke-width="1.5"/>
+    <text x="560" y="277" text-anchor="middle" font-size="13" font-weight="600" fill="#831843">③ 数据存储层</text>
+    <text x="290" y="297" font-size="11" fill="#831843">PostgreSQL (商品主数据)</text>
+    <text x="500" y="297" font-size="11" fill="#831843">ClickHouse (价格时序)</text>
+    <text x="690" y="297" font-size="11" fill="#831843">S3/OSS (Listing快照)</text>
+  </g>
+
+  <!-- 第4层：事件检测 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="330" width="640" height="55" rx="10" fill="url(#eventGrad)" stroke="#0ea5e9" stroke-width="1.5"/>
+    <text x="560" y="352" text-anchor="middle" font-size="13" font-weight="600" fill="#0c4a6e">④ 事件检测层</text>
+    <text x="320" y="372" font-size="11" fill="#0c4a6e">价格 Diff</text>
+    <text x="420" y="372" font-size="11" fill="#0c4a6e">Listing 变更</text>
+    <text x="540" y="372" font-size="11" fill="#0c4a6e">Review 增量</text>
+    <text x="660" y="372" font-size="11" fill="#0c4a6e">库存异动</text>
+    <text x="780" y="372" font-size="11" fill="#0c4a6e">排名突变</text>
+  </g>
+
+  <!-- 第5层：AI推理（高亮） -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="405" width="640" height="80" rx="10" fill="url(#aiGrad)" stroke="#7c3aed" stroke-width="2.5"/>
+    <text x="560" y="432" text-anchor="middle" font-size="14" font-weight="700" fill="#3b0764">⑤ AI 智能推理层</text>
+    <text x="295" y="455" font-size="11" fill="#3b0764">策略意图识别</text>
+    <text x="295" y="472" font-size="10" fill="#5b21b6">(Qwen-Max + Agent)</text>
+    <text x="420" y="455" font-size="11" fill="#3b0764">评论聚类</text>
+    <text x="420" y="472" font-size="10" fill="#5b21b6">(Embedding)</text>
+    <text x="540" y="455" font-size="11" fill="#3b0764">下一步预测</text>
+    <text x="540" y="472" font-size="10" fill="#5b21b6">(DeepSeek-R1)</text>
+    <text x="660" y="455" font-size="11" fill="#3b0764">机会挖掘</text>
+    <text x="660" y="472" font-size="10" fill="#5b21b6">(Qwen-Plus)</text>
+    <text x="770" y="455" font-size="11" fill="#3b0764">风险预警</text>
+    <text x="770" y="472" font-size="10" fill="#5b21b6">(Function Call)</text>
+  </g>
+
+  <!-- 第6层：决策建议 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="505" width="640" height="55" rx="10" fill="url(#decisionGrad)" stroke="#10b981" stroke-width="1.5"/>
+    <text x="560" y="527" text-anchor="middle" font-size="13" font-weight="600" fill="#064e3b">⑥ 决策建议层 (Strategy Copilot)</text>
+    <text x="290" y="547" font-size="11" fill="#064e3b">定价建议</text>
+    <text x="390" y="547" font-size="11" fill="#064e3b">广告预算</text>
+    <text x="500" y="547" font-size="11" fill="#064e3b">Listing 优化</text>
+    <text x="620" y="547" font-size="11" fill="#064e3b">补货提醒</text>
+    <text x="740" y="547" font-size="11" fill="#064e3b">新品开发</text>
+  </g>
+
+  <!-- 第7层：可视化与告警 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="580" width="640" height="55" rx="10" fill="url(#uiGrad)" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="560" y="602" text-anchor="middle" font-size="13" font-weight="600" fill="#7f1d1d">⑦ 可视化 & 告警层</text>
+    <text x="300" y="622" font-size="11" fill="#7f1d1d">竞品时间线</text>
+    <text x="430" y="622" font-size="11" fill="#7f1d1d">AI 报告</text>
+    <text x="540" y="622" font-size="11" fill="#7f1d1d">Dashboard</text>
+    <text x="660" y="622" font-size="11" fill="#7f1d1d">微信/飞书推送</text>
+    <text x="790" y="622" font-size="11" fill="#7f1d1d">RSS / Email</text>
+  </g>
+
+  <!-- 第8层：未来执行 -->
+  <g filter="url(#shadow)">
+    <rect x="240" y="655" width="640" height="50" rx="10" fill="url(#actionGrad)" stroke="#d97706" stroke-width="1.5" stroke-dasharray="6,3"/>
+    <text x="560" y="675" text-anchor="middle" font-size="13" font-weight="600" fill="#451a03">⑧ AI Agent 自动执行层（未来规划）</text>
+    <text x="560" y="693" text-anchor="middle" font-size="10" fill="#7c2d12">价格调整 · 广告优化 · Listing 修改 · 补货下单 — 用户确认后一键执行</text>
+  </g>
+
+  <!-- 垂直流向箭头 -->
+  <g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="560" y1="160" x2="560" y2="178"/>
+    <line x1="560" y1="235" x2="560" y2="253"/>
+    <line x1="560" y1="310" x2="560" y2="328"/>
+    <line x1="560" y1="385" x2="560" y2="403"/>
+    <line x1="560" y1="485" x2="560" y2="503"/>
+    <line x1="560" y1="560" x2="560" y2="578"/>
+    <line x1="560" y1="635" x2="560" y2="653"/>
+  </g>
+
+  <!-- 左侧连接线：用户到 UI 层 -->
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowLight)">
+    <path d="M 170 340 Q 205 340 240 600"/>
+    <path d="M 170 480 Q 205 480 240 430"/>
+  </g>
+
+  <!-- 右侧连接线：AI 层到标注框 -->
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none" stroke-dasharray="4,3" marker-end="url(#arrowLight)">
+    <path d="M 880 445 L 898 445"/>
+  </g>
+
+  <!-- 底部说明 -->
+  <text x="540" y="715" text-anchor="middle" font-size="10" fill="#94a3b8">本架构遵循"数据→事件→推理→决策→执行"闭环；AI 层通过阿里云百炼 Model Router 统一调度 126 个模型</text>
+</svg>
